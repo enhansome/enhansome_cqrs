@@ -292,10 +292,10 @@
             "language": "Java",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T11:20:08Z",
-            "open_issues": 149,
+            "open_issues": 150,
             "owner": "debezium",
             "repo": "debezium",
-            "stars": 13386,
+            "stars": 13387,
             "topics": [
               "apache-kafka",
               "cdc",
@@ -1079,7 +1079,7 @@
                 "open_issues": 4,
                 "owner": "pyeventsourcing",
                 "repo": "eventsourcing",
-                "stars": 1691,
+                "stars": 1690,
                 "topics": [
                   "cqrs",
                   "ddd",
@@ -1276,7 +1276,7 @@
                     "open_issues": 4,
                     "owner": "orbit",
                     "repo": "orbit",
-                    "stars": 1728,
+                    "stars": 1727,
                     "topics": [
                       "actor-model",
                       "actors",
@@ -1572,7 +1572,7 @@
                     "open_issues": 13,
                     "owner": "eventflow",
                     "repo": "EventFlow",
-                    "stars": 2565,
+                    "stars": 2566,
                     "topics": [
                       "async-await",
                       "c-sharp",
@@ -1773,7 +1773,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T09:37:08.845Z",
+    "last_updated": "2026-11-29T09:38:42.604Z",
     "original_repository_info": {
       "archived": false,
       "description": "some links about CQRS / Event Sourcing",
